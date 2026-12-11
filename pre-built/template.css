@@ -24,3 +24,21 @@ html[theme='light'] #moon-icon{
 html[theme='dark'] #sun-icon{
     display: none;
 }
+#top-bar{
+    border-radius: 10px;
+    box-shadow: inset 0px 0px 15px color-mix(in srgb, var(--bg-color, #ffffff) 30%, rgba(128, 128, 128, 0.5));
+    background-color: color-mix(in srgb, var(--bg-color, #ffffff) 70%, rgba(128, 128, 128, 0.5));
+    padding: 0px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+}
+#top-bar #theme-switch{
+    justify-self: left;
+    grid-column: 1;
+}
+#top-bar h2{
+    grid-column: 2;
+    justify-self: center;
+
+}
