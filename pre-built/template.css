@@ -25,10 +25,10 @@ html[theme='dark'] #sun-icon{
     display: none;
 }
 #top-bar{
-    border-radius: 10px;
+    border-radius: 8px;
     box-shadow: inset 0px 0px 15px color-mix(in srgb, var(--bg-color, #ffffff) 30%, rgba(128, 128, 128, 0.5));
     background-color: color-mix(in srgb, var(--bg-color, #ffffff) 70%, rgba(128, 128, 128, 0.5));
-    padding: 0px 20px;
+    padding: 8px 20px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
@@ -44,4 +44,8 @@ html[theme='dark'] #sun-icon{
 }
 body>*{
     user-select: none;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease
+}
+h2{
+    margin: 0px;
 }
