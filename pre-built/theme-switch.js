@@ -1,3 +1,5 @@
+lucide.createIcons()
+
 const button = document.getElementById('theme-switch')
 const html = document.documentElement
 
