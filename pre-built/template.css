@@ -25,7 +25,7 @@ html[theme='dark'] #sun-icon{
     display: none;
 }
 #top-bar{
-    border-radius: 8px;
+    border-radius: 16px;
     box-shadow: inset 0px 0px 15px color-mix(in srgb, var(--bg-color, #ffffff) 30%, rgba(128, 128, 128, 0.5));
     background-color: color-mix(in srgb, var(--bg-color, #ffffff) 70%, rgba(128, 128, 128, 0.5));
     padding: 8px 8px;
