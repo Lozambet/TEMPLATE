@@ -3,6 +3,10 @@ lucide.createIcons()
 const button = document.getElementById('theme-switch')
 const html = document.documentElement
 
+function roots(root){
+    return getComputedStyle(html).getPropertyValue(root).trim()
+}
+
 button.addEventListener('mousedown', ()=>{
     html.setAttribute('theme', html.getAttribute('theme')==='light' ? 'dark':'light')
 })
